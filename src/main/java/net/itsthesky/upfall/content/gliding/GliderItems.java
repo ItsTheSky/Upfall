@@ -14,7 +14,7 @@ public final class GliderItems {
 
     public static final double SPRINT_SPEED = 0.28;
     public static final double DOWN_GLIDE_SPEED = SPRINT_SPEED * 1.5;
-    public static final double DUSK_GLIDE_SPEED = SPRINT_SPEED * 2.0;
+    public static final double DUSK_GLIDE_SPEED = SPRINT_SPEED * 2.25;
 
     public static final TagKey<Item> REPAIRS_DOWN_GLIDER = TagKey.create(Registries.ITEM, Upfall.id("repairs_down_glider"));
     public static final TagKey<Item> REPAIRS_DUSK_GLIDER = TagKey.create(Registries.ITEM, Upfall.id("repairs_dusk_glider"));

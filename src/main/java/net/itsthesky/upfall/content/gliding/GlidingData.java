@@ -12,18 +12,12 @@ import net.itsthesky.upfall.datagen.RecipeContext;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
-//? if >=26.1 {
-/*import net.minecraft.client.data.models.model.ItemModelUtils;
-import net.minecraft.client.data.models.model.ModelTemplates;
-import net.minecraft.client.renderer.item.properties.select.DisplayContext;
-import net.minecraft.world.item.ItemDisplayContext;
-*///?}
 
 final class GlidingData implements DataContribution {
     @Override
     public void lang(ModLanguageProvider lang) {
         lang.add("item.upfall.down_glider.desc", "Hold it while falling to glide down slowly, 1.5x faster than sprinting. No fall damage while held.");
-        lang.add("item.upfall.dusk_glider.desc", "Hold it while falling to glide down slowly, 2x faster than sprinting. No fall damage while held.");
+        lang.add("item.upfall.dusk_glider.desc", "Hold it while falling to glide down slowly, 2.25x faster than sprinting. No fall damage while held.");
     }
 
     @Override
@@ -31,18 +25,13 @@ final class GlidingData implements DataContribution {
         lang.add("item.upfall.down_glider", "Planeur de duvet");
         lang.add("item.upfall.down_glider.desc", "Tenez-le en tombant pour planer lentement, 1,5x plus vite qu'en sprintant. Aucun dégât de chute tant qu'il est en main.");
         lang.add("item.upfall.dusk_glider", "Planeur crépusculaire");
-        lang.add("item.upfall.dusk_glider.desc", "Tenez-le en tombant pour planer lentement, 2x plus vite qu'en sprintant. Aucun dégât de chute tant qu'il est en main.");
+        lang.add("item.upfall.dusk_glider.desc", "Tenez-le en tombant pour planer lentement, 2,25x plus vite qu'en sprintant. Aucun dégât de chute tant qu'il est en main.");
     }
 
     //? if >=26.1 {
     /*@Override
     public void itemModels(ModItemModelProvider models) {
-        for (var glider : java.util.List.of(GliderItems.DOWN_GLIDER, GliderItems.DUSK_GLIDER)) {
-            var icon = ItemModelUtils.plainModel(models.itemModels().createFlatItemModel(glider.get(), ModelTemplates.FLAT_ITEM));
-            var inHand = ItemModelUtils.plainModel(Upfall.id("item/" + glider.getId().getPath() + "_3d"));
-            models.blockModels().itemModelOutput.accept(glider.get(), ItemModelUtils.select(new DisplayContext(), inHand,
-                    ItemModelUtils.when(java.util.List.of(ItemDisplayContext.GUI, ItemDisplayContext.FIXED), icon)));
-        }
+        GlidingModels.itemModels(models);
     }
     *///?}
 

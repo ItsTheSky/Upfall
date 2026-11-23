@@ -57,6 +57,6 @@ Hold a <ItemLink id="down_glider" /> in either hand while falling to glide down 
 
 <ItemImage id="dusk_glider" scale="3" />
 
-The <ItemLink id="dusk_glider" /> is an upgraded Down Glider that flies twice as fast as sprinting. Repair it at an anvil with a Duskwing Plume.
+The <ItemLink id="dusk_glider" /> is an upgraded Down Glider that flies 2.25 times as fast as sprinting. Repair it at an anvil with a Duskwing Plume.
 
 <RecipeFor id="dusk_glider" />
